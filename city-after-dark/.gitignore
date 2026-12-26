@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+cache/
+out/
+audio/
+city/kit/_vehicles_cache/
