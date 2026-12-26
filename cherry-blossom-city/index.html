@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cherry Blossom City — 1:1 Interactive 3D World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="canvas-root" aria-label="Interactive 3D Cherry Blossom City"></div>
+
+  <!-- Loading Overlay -->
+  <div id="loader" role="status" aria-live="polite">
+    <div class="loader-card">
+      <div class="loader-jp">花の都</div>
+      <div class="loader-title">Cherry Blossom City</div>
+      <div class="loader-sub" id="loader-status">Loading sculpted 3D world assets…</div>
+      <div class="loader-bar"><div class="loader-fill" id="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- WebGL Fallback -->
+  <div id="webgl-fallback" hidden>
+    <div class="loader-card">
+      <div class="loader-title">WebGL Context Unavailable</div>
+      <div class="loader-sub">Please reload or enable hardware acceleration in your browser to explore the 3D world.</div>
+    </div>
+  </div>
+
+  <!-- Minimal Toggleable HUD (H to hide/show) -->
+  <div id="hud" class="hud">
+    <header class="hud-top">
+      <div class="brand-pill">
+        <span class="brand-jp">花の都</span>
+        <span class="brand-name">Cherry Blossom City</span>
+        <span class="brand-zone" id="hud-zone-label">Skyline &amp; Mount Fuji</span>
+      </div>
+
+      <div class="top-controls">
+        <div class="segmented" role="group" aria-label="Camera mode">
+          <button type="button" data-mode="tour" class="active">Tour</button>
+          <button type="button" data-mode="fly">Free-Fly</button>
+          <button type="button" data-mode="orbit">Orbit</button>
+        </div>
+
+        <div class="segmented" role="group" aria-label="Time of day">
+          <button type="button" data-tod="day" class="active">Day</button>
+          <button type="button" data-tod="sunset">Sunset</button>
+          <button type="button" data-tod="night">Night</button>
+        </div>
+
+        <div class="segmented" role="group" aria-label="Quality preset">
+          <button type="button" data-quality="balanced" class="active">Balanced</button>
+          <button type="button" data-quality="ultra">Ultra</button>
+        </div>
+
+        <button type="button" id="btn-audio" class="icon-btn" title="Toggle ambient soundscape (M)" aria-pressed="false">
+          <span id="audio-label">Audio Off</span>
+        </button>
+
+        <button type="button" id="btn-export" class="icon-btn" title="Export 3D world to .glb">
+          Export .glb
+        </button>
+
+        <button type="button" id="btn-hide-hud" class="icon-btn" title="Hide HUD (H)">
+          Hide HUD
+        </button>
+      </div>
+    </header>
+
+    <!-- Bottom Controls: Tour Scrubber + 9 Landmark Teleports -->
+    <footer class="hud-bottom">
+      <div class="tour-bar" id="tour-bar">
+        <button type="button" id="btn-play" class="play-btn" aria-label="Play or pause 30s tour">Pause</button>
+        <input type="range" id="tour-scrubber" min="0" max="1000" value="0" aria-label="Cinematic tour timeline" />
+        <span class="tour-time" id="tour-time">00:00 / 00:30</span>
+      </div>
+
+      <nav class="landmarks" id="landmark-bar" aria-label="Landmark teleports">
+        <button type="button" data-landmark="0"><kbd>1</kbd> Skyline</button>
+        <button type="button" data-landmark="1"><kbd>2</kbd> Waterfall</button>
+        <button type="button" data-landmark="2"><kbd>3</kbd> Canal &amp; Koi</button>
+        <button type="button" data-landmark="3"><kbd>4</kbd> Torii Gate</button>
+        <button type="button" data-landmark="4"><kbd>5</kbd> Teahouse</button>
+        <button type="button" data-landmark="5"><kbd>6</kbd> Tea Room</button>
+        <button type="button" data-landmark="6"><kbd>7</kbd> Koi Pond</button>
+        <button type="button" data-landmark="7"><kbd>8</kbd> Treehouses</button>
+        <button type="button" data-landmark="8"><kbd>9</kbd> Cranes</button>
+      </nav>
+
+      <div class="controls-hint" id="controls-hint">
+        <span>Drag: Look / Orbit</span>
+        <span>WASD + Q/E: Free-Fly</span>
+        <span>Shift: Boost</span>
+        <span>1-9: Landmarks</span>
+        <span>Space: Pause Tour</span>
+        <span>H: Hide HUD</span>
+        <span class="fps-chip" id="hud-stats">-- FPS</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Floating Restore Pill when HUD is hidden -->
+  <button type="button" id="btn-show-hud" class="restore-hud-btn" hidden>Show HUD (H)</button>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

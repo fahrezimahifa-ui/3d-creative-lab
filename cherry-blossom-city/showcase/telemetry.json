@@ -1,0 +1,46 @@
+{
+  "console_errors": [],
+  "page_errors": [],
+  "failed_requests": [],
+  "mobile_horizontal_overflow": false,
+  "stats_balanced": {
+    "ready": true,
+    "calls": 3096,
+    "triangles": 11754380,
+    "geometries": 238,
+    "textures": 61,
+    "fps": 60,
+    "tod": "day",
+    "quality": "balanced"
+  },
+  "stats_ultra_overview": {
+    "ready": true,
+    "calls": 2873,
+    "triangles": 11746176,
+    "geometries": 238,
+    "textures": 67,
+    "fps": 60,
+    "tod": "day",
+    "quality": "ultra"
+  },
+  "stats_ultra_tearoom": {
+    "ready": true,
+    "calls": 1740,
+    "triangles": 11432620,
+    "geometries": 256,
+    "textures": 70,
+    "fps": 60,
+    "tod": "day",
+    "quality": "ultra"
+  },
+  "stats_ultra_canal": {
+    "ready": true,
+    "calls": 3188,
+    "triangles": 11768238,
+    "geometries": 256,
+    "textures": 70,
+    "fps": 60,
+    "tod": "day",
+    "quality": "ultra"
+  }
+}
