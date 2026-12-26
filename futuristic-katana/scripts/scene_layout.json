@@ -1,0 +1,81 @@
+{
+  "project": "Futuristic_KATANA",
+  "reference_size": [1672, 941],
+  "render_size": [3840, 2160],
+  "fps": 24,
+  "frame_start": 1,
+  "frame_end": 192,
+  "frame_hero": 73,
+  "frame_loop_check": 193,
+  "room": {
+    "half_x": 2.60,
+    "half_y": 2.60,
+    "floor_z": -0.78,
+    "ceil_z": 2.35,
+    "wall_thickness": 0.16,
+    "comment": "Strictly world-aligned 5.20m x 5.20m x 3.13m atelier. Display centered at (0,0). Orbit radius ~1.92m gives >=0.68m clearance from every wall."
+  },
+  "display_transform": {
+    "yaw_deg": 44.0,
+    "comment": "Display slab, stand, katana, and hero camera rotated +44 deg CCW around Z relative to world room axes so the left (-X) shoji window wall frames x=0..180px cleanly while camera looks into the hollow scabbard mouth."
+  },
+  "slab": {
+    "width": 2.28,
+    "depth": 0.78,
+    "thickness": 0.125,
+    "top_z": 0.0,
+    "pedestal_height": 0.655
+  },
+  "camera": {
+    "local_pos": [-0.52, -1.62, 0.395],
+    "local_target": [0.045, 0.00, 0.228],
+    "focal_mm": 49.0,
+    "sensor_width_mm": 36.0,
+    "fstop": 8.0,
+    "use_dof": true
+  },
+  "orbit_rig": {
+    "pivot_local": [0.0, 0.0, 0.225],
+    "radius": 1.88,
+    "elevation_z": 0.47,
+    "focal_mm": 46.5,
+    "angles_deg": [0, 45, 90, 135, 180, 225, 270, 315]
+  },
+  "katana": {
+    "tilt_deg": 8.2,
+    "pivot_local": [0.0, 0.0, 0.278],
+    "blade_length": 0.805,
+    "tsuka_length": 0.305,
+    "saya_length": 0.835,
+    "saya_offset_z": -0.145
+  },
+  "palette_srgb": {
+    "shadowed_wall": "#252527",
+    "window_plaster": "#515B66",
+    "steel_body": "#47484C",
+    "antique_gold": "#A2855E",
+    "braided_cord": "#40070D",
+    "blade_band": "#C10A13",
+    "lantern_center": "#F34F46",
+    "stone_reflection": "#AC484C"
+  },
+  "landmarks_1672x941": {
+    "blade_tip": [64, 425],
+    "blade_belly": [270, 495],
+    "guard_center": [1200, 349],
+    "handle_end": [1610, 248],
+    "scabbard_opening": [185, 645],
+    "round_red_inset": [1130, 554],
+    "cord_loop": [1390, 423],
+    "stand_medallion": [990, 696],
+    "lantern_center": [1380, 112]
+  },
+  "loop_defaults": {
+    "Loop Frames": 192,
+    "Lantern Variation": 0.06,
+    "Blade Shimmer": 0.14,
+    "Scabbard Shimmer": 0.12,
+    "Crimson Tint": 1.0,
+    "Spill Strength": 1.0
+  }
+}

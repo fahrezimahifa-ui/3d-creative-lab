@@ -1,0 +1,19 @@
+{
+  "display_tris": 178008,
+  "room_tris": 36986,
+  "other_tris": 12,
+  "display_objs": 124,
+  "room_objs": 317,
+  "issues": [],
+  "packed_texture_count": 37,
+  "unpacked_textures": [],
+  "approx_gpu_uncompressed_mb": 394.0,
+  "blender_version": "5.3.1",
+  "active_engine": "BLENDER_EEVEE",
+  "view_transform": "AgX",
+  "look": "AgX - Punchy",
+  "ray_tracing": true,
+  "ray_tracing_method": "SCREEN",
+  "frame_current": 73,
+  "fps": 24
+}
