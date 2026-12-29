@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "All rights reserved (view and evaluation only). If referencing this repository, please cite the original author using the metadata below."
+title: "3D Creative Lab"
+type: software
+authors:
+  - family-names: Mahifa
+    given-names: Fahrezi Baihaki
+    affiliation: "Universitas Multimedia Nusantara"
+    website: "https://fahrezi-portfolio-3d.vercel.app"
+date-released: "2026-12-29"
+url: "https://fahrezi-portfolio-3d.vercel.app/creative-3d"
+repository-code: "https://github.com/fahrezimahifa-ui/3d-creative-lab"
+license-url: "https://github.com/fahrezimahifa-ui/3d-creative-lab/blob/main/LICENSE"
+abstract: "Collection of procedural 3D short films, Slang GPU path tracing pipelines, Blender Python scripts, custom GLSL shaders, and real-time WebGL2 worlds built in code."
+keywords:
+  - 3d-graphics
+  - slang
+  - blender
+  - threejs
+  - glsl
+  - procedural-generation
